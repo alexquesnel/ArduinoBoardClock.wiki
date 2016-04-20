@@ -14,7 +14,11 @@ Our goal is to create a binary clock using multiple breadboards and an Arduino U
 
 #### Step 1: 
 
-A first Arduino Uno implements code to a first and second breadboard. On the first breadboard, 4 blinking LEDs show seconds 1-10. Three other blinking LEDs, situated on top of these first four, show 10, 20, 30, 40, 50, and 60 second intervals. On the second breadboard, four LED's are displaying minutes 1-10, with three more LED's, situated on top of these four, showing 10, 20, 30, 40, 50 and 60 minute intervals.
+A first Arduino Uno implements code to a first and second breadboard. 
+
+On the first breadboard, 4 blinking LEDs show seconds 1-10. Three other blinking LEDs, situated on top of these first four, show 10, 20, 30, 40, 50, and 60 second intervals. 
+
+On the second breadboard, four LED's are displaying minutes 1-10, with three more LED's, situated on top of these four, showing 10, 20, 30, 40, 50 and 60 minute intervals.
 
 #### Step 2:
 
