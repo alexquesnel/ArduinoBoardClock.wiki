@@ -12,13 +12,12 @@ Our goal is to create a binary clock using multiple breadboards and an Arduino U
 
 ### Primary Objective:
 
-Using code, we have 4 blinking LEDs showing seconds 1-10, while 3 other blinking LEDs show 10, 20, 30, 40, 50, and 60 intervals. 
 
-### Secondary Objective: 
 
-We would like to plug another breadboard onto the Arduino Uno in order to project minutes, 1 through 60.
+On the first breadboard with the first Arduino Uno, we have 4 blinking LEDs showing seconds 1-10. Three other blinking LEDs, situated on top of the first four, show 10, 20, 30, 40, 50, and 60 second intervals. On a second breadboard with the same Arduino Uno, four LED's are displaying minutes 1-10, with three more LED's, situated on top of these four, showing 10, 20, 30, 40, 50 and 60 minute intervals.
 
-### Tests Done In Class:
+### 
 
+ We have also successfully connected a second Arduino Uno to the first one using a separate wire. This second Arduino Uno will be used to show hours. 
 
 
