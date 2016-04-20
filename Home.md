@@ -12,12 +12,18 @@ Our goal is to create a binary clock using multiple breadboards and an Arduino U
 
 ### Primary Objective:
 
-#### test
+#### Step 1: 
 
-On the first breadboard with the first Arduino Uno, we have 4 blinking LEDs showing seconds 1-10. Three other blinking LEDs, situated on top of the first four, show 10, 20, 30, 40, 50, and 60 second intervals. On a second breadboard with the same Arduino Uno, four LED's are displaying minutes 1-10, with three more LED's, situated on top of these four, showing 10, 20, 30, 40, 50 and 60 minute intervals.
+A first Arduino Uno implements code to a first and second breadboard. On the first breadboard, 4 blinking LEDs show seconds 1-10. Three other blinking LEDs, situated on top of these first four, show 10, 20, 30, 40, 50, and 60 second intervals. On the second breadboard, four LED's are displaying minutes 1-10, with three more LED's, situated on top of these four, showing 10, 20, 30, 40, 50 and 60 minute intervals.
 
-### 
+#### Step 2:
 
- We have also successfully connected a second Arduino Uno to the first one using a separate wire. This second Arduino Uno will be used to show hours. 
+We have successfully connected a second Arduino Uno and a third breadboard: 
+
+- This new Arduino Uno is connected to the first Arduino Uno using separate Arduino wires (i.e. ground).
+- It is powered using a second USB cable. 
+- This new Arduino Uno implements code to the second and third breadboards.
+
+On the third breadboard, four LED's will be used to show hours 1-8. Two more LED's, on top of these four, will show either 10 or 20 hours. This mimics a French-style hour system, where 13 hours means 1:00 PM, and so on.
 
 
