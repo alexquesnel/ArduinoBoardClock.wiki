@@ -28,6 +28,8 @@ We have successfully connected a second Arduino Uno and a third breadboard:
 - It is powered using a second USB cable. 
 - This new Arduino Uno implements code to the second and third breadboards.
 
-On the third breadboard, four LED's will be used to show hours 1-8. Two more LED's, on top of these four, will show either 10 or 20 hours. This mimics a French-style hour system, where 13 hours means 1:00 PM, and so on.
+On the third breadboard, four LED's will be used to show hours 1-8. Two more LED's, on top of these four, will show either 10 or 20 hours. 
+
+This mimics a French-style hour system, where 13 hours means 1:00 PM, and so on.
 
 
