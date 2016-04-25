@@ -32,4 +32,6 @@ On the third breadboard, four LED's will be used to show hours 1-8. Two more LED
 
 This mimics a French-style hour system, where 13 hours means 1:00 PM, and so on.
 
+### Upcoming Goal:
 
+We would like to be able to display the days and month on a 4 Digital Tube monitor. This is yet to be accomplished. 
