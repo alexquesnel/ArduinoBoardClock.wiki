@@ -8,7 +8,7 @@ Computer Programming 4-1, 2015-2016 LHS
 
 ## Summary:
  
-Our goal is to create a binary clock using multiple breadboards and an Arduino Uno. 
+Our goal is to create a binary clock using multiple breadboards and two Arduino Unos. 
 
 ### Primary Objective:
 
@@ -35,3 +35,4 @@ This mimics a French-style hour system, where 13 hours means 1:00 PM, and so on.
 ### Upcoming Goal:
 
 We would like to be able to display the days and month on a 4 Digital Tube monitor. This is yet to be accomplished. 
+Furthermore, we would like to have the entire circuit be powered by one ardiuno. We would like to modify the amount of nested if statements and make it a case statement in the second arduino. 
